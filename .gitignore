@@ -1,0 +1,44 @@
+# ---- Build Artifacts ----
+*.o
+*.obj
+*.gch
+*.pch
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.out
+*.exe
+*.app
+
+# ---- Build ----
+build/
+build-debug/
+
+# ---- CMake ----
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+
+# ---- CLion / JetBrains ----
+.idea/
+cmake-build-*/
+
+# ---- Editor swap/backup ----
+*.swp
+*.swo
+*~
+*.bak
+
+# ---- OS-specific ----
+.DS_Store
+Thumbs.db
+
+# ---- tooling cache ----
+.cache
